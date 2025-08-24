@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joop'art - Graphiste Designer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+        }
+        
+        .profile {
+            margin-bottom: 30px;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .profile-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .profile h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .profile .title {
+            font-size: 20px;
+            margin-bottom: 15px;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+        
+        .profile p {
+            font-size: 18px;
+            line-height: 1.6;
+            opacity: 0.9;
+            max-width: 400px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+        }
+        
+        .links {
+            width: 100%;
+        }
+        
+        .link-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-decoration: none;
+            color: white;
+        }
+        
+        .link-card:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .link-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 24px;
+        }
+        
+        .whatsapp { background-color: #25D366; }
+        .instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+        .tiktok { background-color: #000000; }
+        .snapchat { background-color: #FFFC00; color: #000; }
+        
+        .link-content {
+            flex: 1;
+            text-align: left;
+        }
+        
+        .link-content h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        
+        .link-content p {
+            font-size: 14px;
+            opacity: 0.8;
+            background: none;
+            padding: 0;
+        }
+        
+        footer {
+            margin-top: 30px;
+            opacity: 0.7;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 600px) {
+            .profile-img {
+                width: 120px;
+                height: 120px;
+            }
+            
+            .profile h1 {
+                font-size: 28px;
+            }
+            
+            .profile .title {
+                font-size: 18px;
+            }
+            
+            .profile p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <div class="profile-img">
+                <img src="mytof.jpg" alt="Joop'art - Graphiste Designer">
+            </div>
+            <h1>Joop'art</h1>
+            <div class="title">Graphiste Designer</div>
+            <p>Créateur visuel passionné, je transforme vos idées en designs percutants. Contactez-moi pour donner vie à vos projets!</p>
+        </div>
+        
+        <div class="links">
+            <a href="https://wa.me/221775008980" target="_blank" class="link-card">
+                <div class="link-icon whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <div class="link-content">
+                    <h3>WhatsApp</h3>
+                    <p>221 77 500 89 80</p>
+                </div>
+            </a>
+            
+            <a href="https://www.instagram.com/joopart1" target="_blank" class="link-card">
+                <div class="link-icon instagram">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <div class="link-content">
+                    <h3>Instagram</h3>
+                    <p>@joopart1</p>
+                </div>
+            </a>
+            
+            <a href="https://www.instagram.com/mouh_zei" target="_blank" class="link-card">
+                <div class="link-icon instagram">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <div class="link-content">
+                    <h3>Instagram Secondaire</h3>
+                    <p>@mouh_zei</p>
+                </div>
+            </a>
+            
+            <a href="https://www.tiktok.com/@joopart3" target="_blank" class="link-card">
+                <div class="link-icon tiktok">
+                    <i class="fab fa-tiktok"></i>
+                </div>
+                <div class="link-content">
+                    <h3>TikTok</h3>
+                    <p>@joopart3</p>
+                </div>
+            </a>
+            
+            <a href="https://www.snapchat.com/add/mouhbruno" target="_blank" class="link-card">
+                <div class="link-icon snapchat">
+                    <i class="fab fa-snapchat"></i>
+                </div>
+                <div class="link-content">
+                    <h3>Snapchat</h3>
+                    <p>@mouhbruno</p>
+                </div>
+            </a>
+        </div>
+        
+        <footer>
+            <p>© 2023 Joop'art - Tous droits réservés</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('.link-card');
+            const profile = document.querySelector('.profile');
+            
+            profile.style.opacity = '0';
+            profile.style.transform = 'translateY(20px)';
+            profile.style.transition = 'all 0.8s ease';
+            
+            setTimeout(() => {
+                profile.style.opacity = '1';
+                profile.style.transform = 'translateY(0)';
+            }, 300);
+            
+            links.forEach((link, index) => {
+                link.style.opacity = '0';
+                link.style.transform = 'translateY(20px)';
+                link.style.transition = `all 0.8s ease ${index * 0.1}s`;
+                
+                setTimeout(() => {
+                    link.style.opacity = '1';
+                    link.style.transform = 'translateY(0)';
+                }, 500 + index * 100);
+                
+                link.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                });
+                
+                link.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
